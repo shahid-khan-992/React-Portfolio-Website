@@ -1,0 +1,48 @@
+.bg-header{
+    padding: 1.3rem;
+    background-image: url('../../assets/background.jpeg');
+    background-size: 200%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 1rem;
+}
+
+strong{
+    font-size: 1.2rem;
+}
+
+h5{
+    font-size: 2.2rem;   
+}
+
+h5 small{
+    font-size: .9rem;
+    font-weight: 500;
+}
+
+.black-inverse{
+    background: var(--background-clr);
+    border: .1rem solid var(--background-clr);
+    color: var(--accent-clr);
+}
+
+.self-start{
+    align-self: flex-start;
+}
+
+.feature{
+   color: var(--text-primary-clr);
+   font-weight: 200;
+}
+
+.check{
+    width: 1.2rem;
+    height: 1.2rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100vw;
+    color: var(--background-clr);
+    font-size: .9rem;
+    background: var(--accent-clr);
+}

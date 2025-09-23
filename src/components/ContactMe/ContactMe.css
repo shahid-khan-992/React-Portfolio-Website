@@ -1,0 +1,56 @@
+form{
+    flex: 2;
+}
+
+.info{
+    flex: 1;
+}
+
+.detail{
+    background: var(--surface-clr);
+    padding: 1.3rem;
+    border-radius: 1rem 1rem 0 0;
+    border: .1rem solid rgba(123, 123, 123, 0.2);
+}
+
+.detail h6{
+    font-size: 1.5rem;
+    text-align: start;
+}
+
+.border-b{
+    border-radius: 0 0 1rem 1rem;
+}
+
+.border-b h5{
+    font-size: 1.5rem;
+}
+
+.input-container{
+    flex: 1;
+}
+
+label{
+    font-size: .9rem;
+    color: var(--text-primary-clr);
+}
+
+.input-field{
+    width: 100%;
+    background: var(--surface-clr);
+    border: .1rem solid rgba(123, 123, 123, 0.2);
+    padding: 1rem;
+    border-radius: .8rem;
+    color: var(--text-secondary-clr);
+    margin-top: .5rem;
+}
+
+.input-field:focus{
+    outline: .09rem solid var(--accent-clr);
+    transition: .5s ease-in-out;
+}
+
+.select,
+.input-field::placeholder{
+    color: var(--text-secondary-clr);
+}

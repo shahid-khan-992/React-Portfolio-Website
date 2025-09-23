@@ -1,0 +1,11 @@
+.about-image,
+.about-content{
+    flex: 1;
+    flex-basis: 300px;
+}
+
+h6{
+    font-size: 2rem;
+    color: var(--accent-clr);
+    text-align: center;
+}
